@@ -9,6 +9,7 @@ Required Commands:
 * next
 * playing
 * displayqueue
+* shuffle
 
 Optional Commands:
 * playlistcreate
